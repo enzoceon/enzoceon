@@ -48,7 +48,7 @@ const enzoceon = {
 
 <img width="95%" src="https://streak-stats.demolab.com?user=Enzoceon&theme=tokyonight&hide_border=true&background=09090f&ring=00e5ff&fire=8b5cf6&currStreakLabel=00e5ff" />
 
-<img width="95%" alt="Contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=Enzoceon&bg_color=09090f&color=00e5ff&line=8b5cf6&point=ffffff&area=true&area_color=30205c&hide_border=true" />
+<img width="95%" alt="Contribution calendar" src="https://ghchart.rshah.org/00e5ff/Enzoceon" />
 
 </div>
 
@@ -77,7 +77,7 @@ const enzoceon = {
 
 If my tools made your day easier, you can fuel the next idea.
 
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/enzoceon)
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub_Sponsors-EA4AAA?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Enzoceon)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-F16061?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/enzoceon)
 [![Patreon](https://img.shields.io/badge/Patreon-F96854?style=flat-square&logo=patreon&logoColor=white)](https://patreon.com/enzoceon)
 [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=flat-square&logo=paypal&logoColor=white)](https://paypal.me/enzoceon)
