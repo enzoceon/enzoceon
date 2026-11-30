@@ -27,6 +27,38 @@ const enzoceon = {
 
 <br/>
 
+## Fight The Boss
+
+<div align="center">
+
+Every click below is real damage. Take down the bug before it takes down my weekend.
+
+</div>
+
+<!-- BOSS-FIGHT:START -->
+<div align="center">
+
+<img src="boss/boss.svg?v=1" alt="Boss fight: The Merge Conflict" width="100%" />
+
+[![SLASH](https://img.shields.io/badge/ATTACK-SLASH-00e5ff?style=for-the-badge&labelColor=09090f)](https://github.com/Enzoceon/Enzoceon/issues/new?title=attack%3Aslash&body=Just%20press%20%22Submit%20new%20issue%22.%20Do%20not%20edit%20the%20title.%20The%20bot%20does%20the%20rest.)
+[![FIREBALL](https://img.shields.io/badge/ATTACK-FIREBALL-ff4d6d?style=for-the-badge&labelColor=09090f)](https://github.com/Enzoceon/Enzoceon/issues/new?title=attack%3Afireball&body=Just%20press%20%22Submit%20new%20issue%22.%20Do%20not%20edit%20the%20title.%20The%20bot%20does%20the%20rest.)
+[![VIBE_CHECK](https://img.shields.io/badge/ATTACK-VIBE_CHECK-8b5cf6?style=for-the-badge&labelColor=09090f)](https://github.com/Enzoceon/Enzoceon/issues/new?title=attack%3Avibe&body=Just%20press%20%22Submit%20new%20issue%22.%20Do%20not%20edit%20the%20title.%20The%20bot%20does%20the%20rest.)
+
+<sub>Click an attack, press "Submit new issue", then refresh in about 20 seconds.</sub>
+
+### Top fighters
+
+No fighters yet. The boss is getting lonely.
+
+### Hall of fame
+
+No boss has fallen yet.
+
+</div>
+<!-- BOSS-FIGHT:END -->
+
+<br/>
+
 ## Tech Stack
 
 <div align="center">
@@ -34,21 +66,6 @@ const enzoceon = {
 <img src="https://skillicons.dev/icons?i=js,ts,python,html,css,react,nextjs,tailwind&theme=dark&perline=8" />
 <br/>
 <img src="https://skillicons.dev/icons?i=nodejs,supabase,firebase,vercel,git,github,figma,vscode&theme=dark&perline=8" />
-
-</div>
-
-<br/>
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Enzoceon&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09090f&title_color=00e5ff&icon_color=8b5cf6&text_color=c9d1d9" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Enzoceon&layout=compact&theme=tokyonight&hide_border=true&bg_color=09090f&title_color=00e5ff&text_color=c9d1d9" />
-
-<img width="95%" src="https://streak-stats.demolab.com?user=Enzoceon&theme=tokyonight&hide_border=true&background=09090f&ring=00e5ff&fire=8b5cf6&currStreakLabel=00e5ff" />
-
-<img width="95%" alt="Contribution calendar" src="https://ghchart.rshah.org/00e5ff/Enzoceon" />
 
 </div>
 
