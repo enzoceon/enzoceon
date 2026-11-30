@@ -47,10 +47,16 @@
 
 <div align="center">
 
+<!-- Tactical Weapons Loadout HUD -->
+<img src="assets/tech-arsenal.svg" alt="Weapons of Choice - Tactical Arsenal" width="100%" />
+
+<br/><br/>
+
+<!-- Skill Icons Matrix -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,html,css,react,nextjs,tailwind&amp;theme=dark&amp;perline=8" alt="Frontend &amp; Languages" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,ts,js,python&amp;theme=dark&amp;perline=8" alt="Frontend &amp; Runtimes" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,supabase,firebase,vercel,git,github,figma,vscode&amp;theme=dark&amp;perline=8" alt="Backend &amp; Tools" />
+  <img src="https://skillicons.dev/icons?i=nodejs,supabase,firebase,vercel,git,github,figma,vscode&amp;theme=dark&amp;perline=8" alt="Cloud, Data &amp; Tooling" />
 </p>
 
 </div>
@@ -65,6 +71,11 @@
 ## 📡 // TELEMETRY &amp; LIVE SATELLITE FEED
 
 <div align="center">
+
+<!-- Orbital Satellite Radar HUD -->
+<img src="assets/satellite-radar.svg" alt="Orbital Telemetry &amp; Radar Feed" width="100%" />
+
+<br/><br/>
 
 <table border="0" align="center">
   <tr>
@@ -98,10 +109,18 @@
 
 <div align="center">
 
+<!-- Secure Quantum Uplink HUD -->
+<img src="assets/comms-hud.svg" alt="Encrypted Comms Gateway" width="100%" />
+
+<br/><br/>
+
 [![Email](https://img.shields.io/badge/COMM_CHANNEL-EMAIL-00f5ff?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;labelColor=090714)](mailto:hello@enzoceon.com)
 [![X](https://img.shields.io/badge/COMM_CHANNEL-X-f72585?style=for-the-badge&amp;logo=x&amp;logoColor=white&amp;labelColor=090714)](https://x.com/enzoceon)
 [![YouTube](https://img.shields.io/badge/STREAM-YOUTUBE-ff0055?style=for-the-badge&amp;logo=youtube&amp;logoColor=white&amp;labelColor=090714)](https://youtube.com/@enzoceon)
 [![Discord](https://img.shields.io/badge/SYNAPSE-DISCORD-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&amp;labelColor=090714)](https://discord.gg/s6hGbr4wRC)
+
+<br/>
+
 [![LinkedIn](https://img.shields.io/badge/NETWORK-LINKEDIN-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=090714)](https://linkedin.com/in/enzoceon)
 [![Instagram](https://img.shields.io/badge/VISUALS-INSTAGRAM-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white&amp;labelColor=090714)](https://instagram.com/enzoceon)
 [![Behance](https://img.shields.io/badge/PORTFOLIO-BEHANCE-1769FF?style=for-the-badge&amp;logo=behance&amp;logoColor=white&amp;labelColor=090714)](https://behance.net/enzoceon)
@@ -120,14 +139,15 @@
 
 <div align="center">
 
-> *"If my tools or creative experiments made your day easier or sparked an idea, you can fuel the next build."*
+<!-- Hyper-Drive Warp Core Reactor -->
+<img src="assets/warp-reactor.svg" alt="Hyper-Drive Warp Reactor" width="100%" />
 
-<br/>
+<br/><br/>
 
-[![GitHub Sponsors](https://img.shields.io/badge/SPONSOR-GITHUB-EA4AAA?style=for-the-badge&amp;logo=githubsponsors&amp;logoColor=white&amp;labelColor=090714)](https://github.com/sponsors/Enzoceon)
-[![Ko-fi](https://img.shields.io/badge/FUEL-KO--FI-F16061?style=for-the-badge&amp;logo=ko-fi&amp;logoColor=white&amp;labelColor=090714)](https://ko-fi.com/enzoceon)
-[![Patreon](https://img.shields.io/badge/SUPPORT-PATREON-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white&amp;labelColor=090714)](https://patreon.com/enzoceon)
-[![PayPal](https://img.shields.io/badge/TRANSACT-PAYPAL-00457C?style=for-the-badge&amp;logo=paypal&amp;logoColor=white&amp;labelColor=090714)](https://paypal.me/enzoceon)
+[![GitHub Sponsors](https://img.shields.io/badge/FUEL_INJECTOR-GITHUB_SPONSORS-EA4AAA?style=for-the-badge&amp;logo=githubsponsors&amp;logoColor=white&amp;labelColor=090714)](https://github.com/sponsors/Enzoceon)
+[![Ko-fi](https://img.shields.io/badge/FUEL_INJECTOR-KO--FI-F16061?style=for-the-badge&amp;logo=ko-fi&amp;logoColor=white&amp;labelColor=090714)](https://ko-fi.com/enzoceon)
+[![Patreon](https://img.shields.io/badge/FUEL_INJECTOR-PATREON-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white&amp;labelColor=090714)](https://patreon.com/enzoceon)
+[![PayPal](https://img.shields.io/badge/FUEL_INJECTOR-PAYPAL-00457C?style=for-the-badge&amp;logo=paypal&amp;logoColor=white&amp;labelColor=090714)](https://paypal.me/enzoceon)
 
 </div>
 
