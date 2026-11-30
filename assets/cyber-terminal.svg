@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" width="100%" height="380" role="img" aria-label="Enzoceon Cyber Terminal">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090714" />
+      <stop offset="50%" stop-color="#0f0c24" />
+      <stop offset="100%" stop-color="#070512" />
+    </linearGradient>
+
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5ff" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#9d4edd" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#f72585" stop-opacity="0.8" />
+    </linearGradient>
+
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5ff" />
+      <stop offset="100%" stop-color="#7209b7" />
+    </linearGradient>
+
+    <linearGradient id="pinkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f72585" />
+      <stop offset="100%" stop-color="#7209b7" />
+    </linearGradient>
+
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffb703" />
+      <stop offset="100%" stop-color="#fb8500" />
+    </linearGradient>
+
+    <filter id="neon" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes barPulse1 {
+      0%, 100% { width: 140px; }
+      50% { width: 200px; }
+    }
+    @keyframes barPulse2 {
+      0%, 100% { width: 180px; }
+      50% { width: 110px; }
+    }
+    @keyframes barPulse3 {
+      0%, 100% { width: 195px; }
+      50% { width: 215px; }
+    }
+    @keyframes waveDash {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -120; }
+    }
+    @keyframes liveDot {
+      0%, 100% { opacity: 0.3; transform: scale(0.9); }
+      50% { opacity: 1; transform: scale(1.3); }
+    }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; }
+    .cursor { animation: cursorBlink 1s infinite; fill: #00f5ff; }
+    .wave { stroke-dasharray: 10 5; animation: waveDash 3s linear infinite; }
+    .dot-pulse { transform-origin: center; animation: liveDot 2s ease-in-out infinite; }
+  </style>
+
+  <!-- Terminal Window Outer Container -->
+  <rect width="880" height="380" rx="14" fill="url(#termBg)" stroke="url(#termBorder)" stroke-width="1.5" />
+
+  <!-- Terminal Top Bar -->
+  <path d="M 0 14 C 0 6.268 6.268 0 14 0 L 866 0 C 873.732 0 880 6.268 880 14 L 880 38 L 0 38 Z" fill="#0d091e" />
+  <line x1="0" y1="38" x2="880" y2="38" stroke="#1d1538" stroke-width="1" />
+
+  <!-- Window Action Buttons -->
+  <circle cx="24" cy="19" r="6" fill="#f72585" opacity="0.9" filter="url(#neon)" />
+  <circle cx="44" cy="19" r="6" fill="#ffb703" opacity="0.9" />
+  <circle cx="64" cy="19" r="6" fill="#00f5ff" opacity="0.9" filter="url(#neon)" />
+
+  <!-- Title Centered in Top Bar -->
+  <text class="mono" x="440" y="23" font-size="11.5" font-weight="600" fill="#8d87af" text-anchor="middle" letter-spacing="1">
+    enzoceon@hyper-workstation: ~ (zsh) — VIBE ENGINE v4.2
+  </text>
+
+  <!-- Live Pulse Dot in Top Bar -->
+  <g transform="translate(845, 19)">
+    <circle cx="0" cy="0" r="4.5" fill="#00f5ff" class="dot-pulse" />
+  </g>
+
+  <!-- Terminal Content Body -->
+  <g transform="translate(32, 60)">
+    <!-- Command Prompt Line -->
+    <text class="mono" x="0" y="16" font-size="13" font-weight="700">
+      <tspan fill="#00f5ff">enzoceon@matrix</tspan><tspan fill="#8b8fa8">:</tspan><tspan fill="#f72585">~</tspan><tspan fill="#8b8fa8">$</tspan>
+      <tspan fill="#ffffff" font-weight="500"> cat mission_manifesto.json</tspan>
+    </text>
+
+    <!-- JSON Block (Left Column) -->
+    <g transform="translate(10, 42)" class="mono" font-size="12" line-height="1.6">
+      <text x="0" y="0" fill="#8b8fa8">{</text>
+      
+      <text x="18" y="22">
+        <tspan fill="#9d4edd">"creator"</tspan><tspan fill="#8b8fa8">: </tspan><tspan fill="#00f5ff">"Enzoceon"</tspan><tspan fill="#8b8fa8">,</tspan>
+      </text>
+
+      <text x="18" y="44">
+        <tspan fill="#9d4edd">"specialization"</tspan><tspan fill="#8b8fa8">: </tspan><tspan fill="#f72585">"Creative Dev &amp; Vibecoder"</tspan><tspan fill="#8b8fa8">,</tspan>
+      </text>
+
+      <text x="18" y="66">
+        <tspan fill="#9d4edd">"core_philosophy"</tspan><tspan fill="#8b8fa8">: </tspan><tspan fill="#ffb703">"Code is art. Make it move."</tspan><tspan fill="#8b8fa8">,</tspan>
+      </text>
+
+      <text x="18" y="88">
+        <tspan fill="#9d4edd">"weapons_of_choice"</tspan><tspan fill="#8b8fa8">: [</tspan>
+      </text>
+      <text x="36" y="108" fill="#00f5ff">
+        "React", "Next.js", "TypeScript", "Tailwind", "Python"
+      </text>
+      <text x="18" y="128" fill="#8b8fa8">],</text>
+
+      <text x="18" y="150">
+        <tspan fill="#9d4edd">"current_status"</tspan><tspan fill="#8b8fa8">: </tspan><tspan fill="#00f5ff">"Brewing chaos &amp; shipping tools"</tspan><tspan fill="#8b8fa8">,</tspan>
+      </text>
+
+      <text x="18" y="172">
+        <tspan fill="#9d4edd">"passion_metric"</tspan><tspan fill="#8b8fa8">: </tspan><tspan fill="#f72585">"Infinity / 10"</tspan>
+      </text>
+
+      <text x="0" y="194" fill="#8b8fa8">}</text>
+
+      <!-- Active Prompt with Blinking Cursor -->
+      <text x="0" y="228" font-size="13" font-weight="700">
+        <tspan fill="#00f5ff">enzoceon@matrix</tspan><tspan fill="#8b8fa8">:</tspan><tspan fill="#f72585">~</tspan><tspan fill="#8b8fa8">$ </tspan>
+        <tspan fill="#ffffff" font-weight="500">./deploy_future.sh --unlimited</tspan>
+        <tspan class="cursor">█</tspan>
+      </text>
+    </g>
+
+    <!-- Vertical Divider -->
+    <line x1="510" y1="20" x2="510" y2="280" stroke="#221845" stroke-width="1.5" stroke-dasharray="4 4" />
+
+    <!-- Right Column: Real-time Telemetry & Vital Gauges -->
+    <g transform="translate(540, 20)">
+      <text class="mono" x="0" y="14" font-size="11" font-weight="700" fill="#00f5ff" letter-spacing="2">
+        REALTIME TELEMETRY GAUGE
+      </text>
+
+      <!-- Telemetry Bar 1: CREATIVE ENGINE -->
+      <g transform="translate(0, 36)">
+        <text class="mono" x="0" y="12" font-size="10.5" fill="#8d87af">CREATIVITY OVERCLOCK</text>
+        <text class="mono" x="250" y="12" font-size="10.5" font-weight="700" fill="#00f5ff" text-anchor="end">99.8%</text>
+        <rect x="0" y="20" width="250" height="8" rx="4" fill="#130d2e" />
+        <rect class="bar-pulse" x="0" y="20" width="200" height="8" rx="4" fill="url(#cyanGrad)" style="animation: barPulse1 2.8s ease-in-out infinite alternate;" />
+      </g>
+
+      <!-- Telemetry Bar 2: SHIPPING VELOCITY -->
+      <g transform="translate(0, 84)">
+        <text class="mono" x="0" y="12" font-size="10.5" fill="#8d87af">SHIPPING VELOCITY</text>
+        <text class="mono" x="250" y="12" font-size="10.5" font-weight="700" fill="#f72585" text-anchor="end">HYPERDRIVE</text>
+        <rect x="0" y="20" width="250" height="8" rx="4" fill="#130d2e" />
+        <rect x="0" y="20" width="180" height="8" rx="4" fill="url(#pinkGrad)" style="animation: barPulse2 3.4s ease-in-out infinite alternate;" />
+      </g>
+
+      <!-- Telemetry Bar 3: AESTHETIC PROTOCOL -->
+      <g transform="translate(0, 132)">
+        <text class="mono" x="0" y="12" font-size="10.5" fill="#8d87af">AESTHETIC PROTOCOL</text>
+        <text class="mono" x="250" y="12" font-size="10.5" font-weight="700" fill="#ffb703" text-anchor="end">MAXED</text>
+        <rect x="0" y="20" width="250" height="8" rx="4" fill="#130d2e" />
+        <rect x="0" y="20" width="215" height="8" rx="4" fill="url(#amberGrad)" style="animation: barPulse3 2.2s ease-in-out infinite alternate;" />
+      </g>
+
+      <!-- Oscilloscope / Heartbeat Soundwave -->
+      <g transform="translate(0, 195)">
+        <text class="mono" x="0" y="0" font-size="10" fill="#8d87af" letter-spacing="1">SYNAPSE FREQUENCY</text>
+        <rect x="0" y="10" width="250" height="42" rx="6" fill="#080516" stroke="#221845" stroke-width="1" />
+        <!-- Wave path -->
+        <path class="wave" d="M 10 31 L 50 31 L 65 18 L 80 44 L 95 24 L 110 38 L 125 31 L 160 31 L 175 16 L 190 46 L 205 31 L 240 31" fill="none" stroke="#00f5ff" stroke-width="2" filter="url(#neon)" />
+      </g>
+    </g>
+  </g>
+</svg>
