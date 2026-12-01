@@ -1,158 +1,79 @@
 <div align="center">
 
-<!-- Hero Animated Cyber Banner -->
-<img src="assets/hero-banner.svg" alt="Enzoceon // Vibecoder &amp; Creative Developer" width="100%" />
+<img src="assets/hero.svg" alt="Enzoceon, vibecoder and creative developer" width="100%" />
 
-<br/><br/>
-
-<!-- Realtime Typing Animation -->
-<img alt="Enzoceon Terminal Typing" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=20&amp;duration=2400&amp;pause=800&amp;color=00F5FF&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Vibecoder+%26+Creative+Developer;Crafting+hyper-interactive+digital+experiences;Turning+wild+ideas+into+shipped+reality;Design.+Code.+Break+the+rules.+Repeat." />
-
-<br/><br/>
-
-<!-- Holographic Status Cards -->
-<img src="assets/status-cards.svg" alt="Core Status" width="100%" />
-
-<br/><br/>
-
-<!-- Live Counters -->
-<img src="https://komarev.com/ghpvc/?username=Enzoceon&amp;style=for-the-badge&amp;color=00f5ff&amp;labelColor=090714&amp;label=SYSTEM+VISITS" />
-<img src="https://img.shields.io/github/followers/Enzoceon?style=for-the-badge&amp;color=f72585&amp;labelColor=090714&amp;label=OPERATIVES" />
-
-</div>
-
-<br/>
-
-<!-- Cyber Divider -->
-<img src="assets/cyber-divider.svg" width="100%" />
-
-<br/>
-
-## ⚡ // NEURAL ARCHITECTURE
-
-<div align="center">
-
-<img src="assets/cyber-terminal.svg" alt="Enzoceon Cyber Terminal" width="100%" />
-
-</div>
-
-<br/>
-
-<!-- Cyber Divider -->
-<img src="assets/cyber-divider.svg" width="100%" />
-
-<br/>
-
-## 🛠 // WEAPONS OF CHOICE
-
-<div align="center">
-
-<!-- Tactical Weapons Loadout HUD -->
-<img src="assets/tech-arsenal.svg" alt="Weapons of Choice - Tactical Arsenal" width="100%" />
-
-<br/><br/>
-
-<!-- Skill Icons Matrix -->
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,ts,js,python&amp;theme=dark&amp;perline=8" alt="Frontend &amp; Runtimes" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,supabase,firebase,vercel,git,github,figma,vscode&amp;theme=dark&amp;perline=8" alt="Cloud, Data &amp; Tooling" />
-</p>
-
-</div>
-
-<br/>
-
-<!-- Cyber Divider -->
-<img src="assets/cyber-divider.svg" width="100%" />
-
-<br/>
-
-## 📡 // TELEMETRY &amp; LIVE SATELLITE FEED
-
-<div align="center">
-
-<!-- Orbital Satellite Radar HUD -->
-<img src="assets/satellite-radar.svg" alt="Orbital Telemetry &amp; Radar Feed" width="100%" />
-
-<br/><br/>
-
-<table border="0" align="center">
-  <tr>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=Enzoceon&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=090714&amp;title_color=00f5ff&amp;icon_color=f72585&amp;text_color=c9d1d9" alt="GitHub Stats" />
-    </td>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Enzoceon&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=090714&amp;title_color=00f5ff&amp;text_color=c9d1d9" alt="Top Languages" />
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<img width="95%" src="https://streak-stats.demolab.com?user=Enzoceon&amp;theme=tokyonight&amp;hide_border=true&amp;background=090714&amp;ring=00f5ff&amp;fire=f72585&amp;currStreakLabel=00f5ff" alt="GitHub Streak" />
-
-<br/><br/>
-
-<img width="95%" alt="Contribution Matrix" src="https://ghchart.rshah.org/00f5ff/Enzoceon" />
-
-</div>
-
-<br/>
-
-<!-- Cyber Divider -->
-<img src="assets/cyber-divider.svg" width="100%" />
-
-<br/>
-
-## 🌐 // ENCRYPTED COMMS &amp; UPLINKS
-
-<div align="center">
-
-<!-- Secure Quantum Uplink HUD -->
-<img src="assets/comms-hud.svg" alt="Encrypted Comms Gateway" width="100%" />
-
-<br/><br/>
-
-[![Email](https://img.shields.io/badge/COMM_CHANNEL-EMAIL-00f5ff?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;labelColor=090714)](mailto:hello@enzoceon.com)
-[![X](https://img.shields.io/badge/COMM_CHANNEL-X-f72585?style=for-the-badge&amp;logo=x&amp;logoColor=white&amp;labelColor=090714)](https://x.com/enzoceon)
-[![YouTube](https://img.shields.io/badge/STREAM-YOUTUBE-ff0055?style=for-the-badge&amp;logo=youtube&amp;logoColor=white&amp;labelColor=090714)](https://youtube.com/@enzoceon)
-[![Discord](https://img.shields.io/badge/SYNAPSE-DISCORD-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&amp;labelColor=090714)](https://discord.gg/s6hGbr4wRC)
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/NETWORK-LINKEDIN-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&amp;labelColor=090714)](https://linkedin.com/in/enzoceon)
-[![Instagram](https://img.shields.io/badge/VISUALS-INSTAGRAM-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white&amp;labelColor=090714)](https://instagram.com/enzoceon)
-[![Behance](https://img.shields.io/badge/PORTFOLIO-BEHANCE-1769FF?style=for-the-badge&amp;logo=behance&amp;logoColor=white&amp;labelColor=090714)](https://behance.net/enzoceon)
-[![Bluesky](https://img.shields.io/badge/FEED-BLUESKY-0285FF?style=for-the-badge&amp;logo=bluesky&amp;logoColor=white&amp;labelColor=090714)](https://bsky.app/profile/enzoceon)
-
-</div>
-
-<br/>
-
-<!-- Cyber Divider -->
-<img src="assets/cyber-divider.svg" width="100%" />
-
-<br/>
-
-## ⚡ // FUEL THE SHIP
-
-<div align="center">
-
-<!-- Hyper-Drive Warp Core Reactor -->
-<img src="assets/warp-reactor.svg" alt="Hyper-Drive Warp Reactor" width="100%" />
-
-<br/><br/>
-
-[![GitHub Sponsors](https://img.shields.io/badge/FUEL_INJECTOR-GITHUB_SPONSORS-EA4AAA?style=for-the-badge&amp;logo=githubsponsors&amp;logoColor=white&amp;labelColor=090714)](https://github.com/sponsors/Enzoceon)
-[![Ko-fi](https://img.shields.io/badge/FUEL_INJECTOR-KO--FI-F16061?style=for-the-badge&amp;logo=ko-fi&amp;logoColor=white&amp;labelColor=090714)](https://ko-fi.com/enzoceon)
-[![Patreon](https://img.shields.io/badge/FUEL_INJECTOR-PATREON-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white&amp;labelColor=090714)](https://patreon.com/enzoceon)
-[![PayPal](https://img.shields.io/badge/FUEL_INJECTOR-PAYPAL-00457C?style=for-the-badge&amp;logo=paypal&amp;logoColor=white&amp;labelColor=090714)](https://paypal.me/enzoceon)
+<img src="assets/marquee.svg" alt="Vibecoder, creative developer, UI and UX, automation, design, digital art" width="100%" />
 
 </div>
 
 <br/>
 
 <div align="center">
-<img width="100%" alt="Cyber Wave Footer" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:00f5ff,45:9d4edd,80:f72585,100:090714&amp;height=120&amp;section=footer&amp;animation=fadeIn" />
+
+<img src="assets/h-about.svg" alt="01 About" width="100%" />
+
+<img src="assets/terminal.svg" alt="Terminal: enzoceon is a vibecoder and creative developer who turns wild ideas into useful tools" width="100%" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="assets/h-stack.svg" alt="02 Orbit" width="100%" />
+
+<img src="assets/orbit.svg" alt="Tech stack orbiting a core: JavaScript, TypeScript, Python, React, Next.js, Tailwind, Node.js, Supabase, Firebase, Git, GitHub, Figma, VS Code, Vercel, Blender, Photoshop" width="100%" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="assets/h-ideas.svg" alt="03 Idea Lab" width="100%" />
+
+<img src="assets/idea-machine.svg" alt="Idea slot machine that keeps generating questionable product ideas" width="100%" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="assets/h-connect.svg" alt="04 Signal" width="100%" />
+
+<br/>
+
+<a href="mailto:hello@enzoceon.com"><img src="assets/btn-email.svg" alt="Email" /></a>
+<a href="https://x.com/enzoceon"><img src="assets/btn-x.svg" alt="X" /></a>
+<a href="https://youtube.com/@enzoceon"><img src="assets/btn-youtube.svg" alt="YouTube" /></a>
+<a href="https://instagram.com/enzoceon"><img src="assets/btn-instagram.svg" alt="Instagram" /></a>
+<a href="https://linkedin.com/in/enzoceon"><img src="assets/btn-linkedin.svg" alt="LinkedIn" /></a>
+<a href="https://discord.gg/s6hGbr4wRC"><img src="assets/btn-discord.svg" alt="Discord" /></a>
+<a href="https://behance.net/enzoceon"><img src="assets/btn-behance.svg" alt="Behance" /></a>
+<a href="https://bsky.app/profile/enzoceon"><img src="assets/btn-bluesky.svg" alt="Bluesky" /></a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="assets/h-support.svg" alt="05 Fuel" width="100%" />
+
+<br/>
+
+<a href="https://github.com/sponsors/Enzoceon"><img src="assets/btn-sponsors.svg" alt="GitHub Sponsors" /></a>
+<a href="https://ko-fi.com/enzoceon"><img src="assets/btn-kofi.svg" alt="Ko-fi" /></a>
+<a href="https://patreon.com/enzoceon"><img src="assets/btn-patreon.svg" alt="Patreon" /></a>
+<a href="https://paypal.me/enzoceon"><img src="assets/btn-paypal.svg" alt="PayPal" /></a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="assets/footer.svg" alt="See you in the next ship. Made with caffeine, curiosity and questionable prompts." width="100%" />
+
 </div>

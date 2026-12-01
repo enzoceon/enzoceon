@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="46" viewBox="0 0 116 46" role="img" aria-label="KO-FI">
+<defs>
+<clipPath id="c"><rect width="116" height="46" rx="23"/></clipPath>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="tint" x1="0" x2="1"><stop offset="0" stop-color="#ff6a6a" stop-opacity=".22"/><stop offset="1" stop-color="#ff6a6a" stop-opacity=".04"/></linearGradient>
+</defs>
+<style>
+.m{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.bd{animation:bd 2.4s ease-in-out infinite alternate;animation-delay:-0.89s}
+@keyframes bd{from{stroke-opacity:.45}to{stroke-opacity:1}}
+.sw{animation:sw 3.6s ease-in-out infinite;animation-delay:-0.89s}
+@keyframes sw{0%{transform:translateX(-70px) skewX(-20deg)}45%,100%{transform:translateX(156px) skewX(-20deg)}}
+.dt{animation:dt 1.6s ease-in-out infinite;animation-delay:-0.89s;transform-box:fill-box;transform-origin:center}
+@keyframes dt{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.7);opacity:.4}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#c)">
+<rect width="116" height="46" fill="#0d0b1a"/>
+<rect width="116" height="46" fill="url(#tint)"/>
+<rect class="sw" x="0" y="0" width="34" height="46" fill="url(#sh)"/>
+</g>
+<rect class="bd" x="1" y="1" width="114" height="44" rx="22" fill="none" stroke="#ff6a6a" stroke-width="1.8"/>
+<circle class="dt" cx="24" cy="23" r="4.5" fill="#ff6a6a"/>
+<text class="m" x="40" y="28" font-size="15" font-weight="700" textLength="48" lengthAdjust="spacing" fill="#f5f7ff">KO-FI</text>
+</svg>

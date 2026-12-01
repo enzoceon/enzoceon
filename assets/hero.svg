@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-label="Enzoceon, vibecoder and creative developer. Animated synthwave banner.">
+<defs>
+<clipPath id="hc"><rect width="1000" height="440" rx="22"/></clipPath>
+<clipPath id="fl"><rect y="300" width="1000" height="140"/></clipPath>
+<clipPath id="sunc"><circle cx="500" cy="300" r="120"/></clipPath>
+<clipPath id="sk"><rect width="1000" height="300"/></clipPath>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05050a"/><stop offset=".65" stop-color="#120d28"/><stop offset="1" stop-color="#1a1040"/></linearGradient>
+<radialGradient id="aC"><stop offset="0" stop-color="#00e5ff" stop-opacity=".30"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="aP"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".42"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+<radialGradient id="aK"><stop offset="0" stop-color="#ff3df5" stop-opacity=".22"/><stop offset="1" stop-color="#ff3df5" stop-opacity="0"/></radialGradient>
+<linearGradient id="sun" gradientUnits="userSpaceOnUse" x1="0" y1="180" x2="0" y2="300"><stop offset="0" stop-color="#00e5ff"/><stop offset=".55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#ff3df5"/></linearGradient>
+<radialGradient id="hz"><stop offset="0" stop-color="#00e5ff" stop-opacity=".55"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".05"/><stop offset="1" stop-color="#8b5cf6" stop-opacity=".38"/></linearGradient>
+<linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00e5ff" stop-opacity="0"/><stop offset=".5" stop-color="#00e5ff" stop-opacity=".22"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/></linearGradient>
+<linearGradient id="tg" gradientUnits="userSpaceOnUse" x1="250" y1="0" x2="750" y2="0" spreadMethod="repeat">
+<stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#7df4ff"/><stop offset=".7" stop-color="#c4b5fd"/><stop offset="1" stop-color="#ffffff"/>
+<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="500 0" dur="4s" repeatCount="indefinite"/>
+</linearGradient>
+</defs>
+<style>
+.m{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.au{transform-box:fill-box;transform-origin:center}
+.a1{animation:d1 18s ease-in-out infinite alternate}
+.a2{animation:d2 22s ease-in-out infinite alternate}
+.a3{animation:d3 16s ease-in-out infinite alternate}
+@keyframes d1{to{transform:translate(160px,50px) scale(1.15)}}
+@keyframes d2{to{transform:translate(-180px,70px) scale(.9)}}
+@keyframes d3{to{transform:translate(120px,-60px) scale(1.2)}}
+.gl{stroke:#8b5cf6;stroke-width:1.6;animation:gl 3.6s cubic-bezier(.55,0,1,.65) infinite}
+@keyframes gl{0%{transform:translateY(0);opacity:0}12%{opacity:.35}100%{transform:translateY(140px);opacity:1}}
+.vl{stroke:#8b5cf6;stroke-width:1;opacity:.4}
+.pt{animation:rise 6s ease-in infinite}
+@keyframes rise{0%{transform:translateY(30px);opacity:0}20%{opacity:.9}100%{transform:translateY(-70px);opacity:0}}
+.sun{animation:sunp 3s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes sunp{from{opacity:.82;transform:scale(1)}to{opacity:1;transform:scale(1.035)}}
+.ga{opacity:0;animation:ga 5s infinite;transform-box:fill-box;transform-origin:center}
+.gb{opacity:0;animation:gb 5s infinite;transform-box:fill-box;transform-origin:center}
+.gm{animation:gm 5s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes ga{0%,37%,87%,100%{transform:translate(0,0);opacity:0}38%{transform:translate(-5px,0);opacity:.9}39.5%{opacity:0}88%{transform:translate(-16px,3px);opacity:1}90%{transform:translate(12px,-4px);opacity:1}92%{transform:translate(-8px,2px);opacity:1}94%{transform:translate(0,0);opacity:.9}95%{opacity:0}}
+@keyframes gb{0%,37%,87%,100%{transform:translate(0,0);opacity:0}38%{transform:translate(5px,0);opacity:.9}39.5%{opacity:0}88%{transform:translate(16px,-3px);opacity:1}90%{transform:translate(-12px,4px);opacity:1}92%{transform:translate(8px,-2px);opacity:1}94%{transform:translate(0,0);opacity:.9}95%{opacity:0}}
+@keyframes gm{0%,87%,100%{transform:none}89%{transform:skewX(-14deg)}91%{transform:skewX(11deg)}93%{transform:skewX(-4deg)}95%{transform:none}}
+.scan{animation:scan 4.5s linear infinite}
+@keyframes scan{0%{transform:translateY(40px);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(250px);opacity:0}}
+.ph{opacity:0;animation:ph 14s infinite}
+.ph1{opacity:1}
+.ph2{animation-delay:3.5s}.ph3{animation-delay:7s}.ph4{animation-delay:10.5s}
+@keyframes ph{0%{opacity:0;transform:translateY(8px)}3%{opacity:1;transform:translateY(0)}22%{opacity:1;transform:translateY(0)}25%{opacity:0;transform:translateY(-8px)}100%{opacity:0}}
+.br{fill:none;stroke:#00e5ff;stroke-width:2.5;stroke-linecap:round;animation:br 2.4s ease-in-out infinite alternate}
+@keyframes br{from{opacity:.3}to{opacity:1}}
+.dot{animation:blink 1.2s step-end infinite}
+@keyframes blink{0%{opacity:1}50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#hc)">
+<rect width="1000" height="440" fill="url(#bg)"/>
+<circle class="au a1" cx="200" cy="120" r="270" fill="url(#aC)"/>
+<circle class="au a2" cx="830" cy="110" r="290" fill="url(#aP)"/>
+<circle class="au a3" cx="520" cy="300" r="250" fill="url(#aK)"/>
+<circle class="pt" style="animation-duration:4s;animation-delay:-8.42s" cx="610.28" cy="298.47" r="1.84" fill="#ff3df5"/><circle class="pt" style="animation-duration:4.43s;animation-delay:-5.98s" cx="382.97" cy="325.43" r="1.09" fill="#00e5ff"/><circle class="pt" style="animation-duration:8.93s;animation-delay:-1.48s" cx="408.35" cy="329.67" r="1.62" fill="#fff"/><circle class="pt" style="animation-duration:7.14s;animation-delay:-5.79s" cx="928.09" cy="356.27" r="1.81" fill="#ff3df5"/><circle class="pt" style="animation-duration:5.34s;animation-delay:-6.18s" cx="878.7" cy="98.56" r="2.27" fill="#fff"/><circle class="pt" style="animation-duration:6.88s;animation-delay:-7.31s" cx="440.35" cy="352.09" r="1.17" fill="#00e5ff"/><circle class="pt" style="animation-duration:5.49s;animation-delay:-5.05s" cx="397.3" cy="252.42" r="1.36" fill="#ff3df5"/><circle class="pt" style="animation-duration:7.44s;animation-delay:-5.22s" cx="967.52" cy="205.27" r="0.85" fill="#00e5ff"/><circle class="pt" style="animation-duration:7.52s;animation-delay:-6.79s" cx="591.24" cy="134.14" r="1.47" fill="#fff"/><circle class="pt" style="animation-duration:6.51s;animation-delay:-7.09s" cx="126.03" cy="187.1" r="1.73" fill="#ff3df5"/><circle class="pt" style="animation-duration:8.62s;animation-delay:-8.95s" cx="772.32" cy="158.58" r="1.01" fill="#fff"/><circle class="pt" style="animation-duration:6.28s;animation-delay:-7.45s" cx="530.56" cy="359.29" r="2.26" fill="#00e5ff"/><circle class="pt" style="animation-duration:5.74s;animation-delay:-7.23s" cx="676.39" cy="258.67" r="0.82" fill="#ff3df5"/><circle class="pt" style="animation-duration:8.19s;animation-delay:-3.75s" cx="902.97" cy="315.06" r="1.46" fill="#00e5ff"/><circle class="pt" style="animation-duration:6.73s;animation-delay:-1.27s" cx="374.41" cy="172.88" r="0.84" fill="#fff"/><circle class="pt" style="animation-duration:7.67s;animation-delay:-1.44s" cx="296.1" cy="71.84" r="2.11" fill="#ff3df5"/><circle class="pt" style="animation-duration:6.72s;animation-delay:-8.09s" cx="259.24" cy="224.65" r="2.15" fill="#fff"/><circle class="pt" style="animation-duration:6s;animation-delay:-6.79s" cx="466.17" cy="251.18" r="2.09" fill="#00e5ff"/><circle class="pt" style="animation-duration:7.94s;animation-delay:-4.71s" cx="848.64" cy="356.45" r="1.08" fill="#ff3df5"/><circle class="pt" style="animation-duration:8.88s;animation-delay:-3.24s" cx="73.02" cy="81.25" r="2.33" fill="#00e5ff"/><circle class="pt" style="animation-duration:5.88s;animation-delay:-5.98s" cx="958.27" cy="180" r="2.32" fill="#fff"/><circle class="pt" style="animation-duration:6.34s;animation-delay:-0.45s" cx="102.54" cy="145.6" r="0.99" fill="#ff3df5"/><circle class="pt" style="animation-duration:4.4s;animation-delay:-4.03s" cx="277.27" cy="131.62" r="1.22" fill="#fff"/><circle class="pt" style="animation-duration:7.25s;animation-delay:-7.84s" cx="670.9" cy="258.99" r="1.3" fill="#00e5ff"/><circle class="pt" style="animation-duration:6.27s;animation-delay:-8.19s" cx="43.33" cy="125.26" r="1.32" fill="#ff3df5"/><circle class="pt" style="animation-duration:4.37s;animation-delay:-1.78s" cx="292.69" cy="237.94" r="1.62" fill="#00e5ff"/><circle class="pt" style="animation-duration:4.56s;animation-delay:-7.72s" cx="581.12" cy="239.39" r="1.5" fill="#fff"/><circle class="pt" style="animation-duration:7.59s;animation-delay:-4.29s" cx="56.33" cy="238.39" r="1.98" fill="#ff3df5"/><circle class="pt" style="animation-duration:5.46s;animation-delay:-0.93s" cx="674.82" cy="235.39" r="1.4" fill="#fff"/><circle class="pt" style="animation-duration:5.26s;animation-delay:-5.54s" cx="172.74" cy="141.88" r="1.67" fill="#00e5ff"/><circle class="pt" style="animation-duration:4.13s;animation-delay:-3.69s" cx="719.13" cy="298.68" r="1.92" fill="#ff3df5"/><circle class="pt" style="animation-duration:7.05s;animation-delay:-4s" cx="916.83" cy="280.54" r="1.34" fill="#00e5ff"/><circle class="pt" style="animation-duration:4.46s;animation-delay:-5.56s" cx="592.35" cy="302.76" r="2.08" fill="#fff"/><circle class="pt" style="animation-duration:8.11s;animation-delay:-6.77s" cx="559.22" cy="122.46" r="1.82" fill="#ff3df5"/>
+<g clip-path="url(#sk)">
+<g class="sun"><circle cx="500" cy="300" r="120" fill="url(#sun)"/><g clip-path="url(#sunc)"><rect x="370" y="290" width="260" height="4" fill="#07070d"/><rect x="370" y="276" width="260" height="5" fill="#07070d"/><rect x="370" y="260" width="260" height="7" fill="#07070d"/><rect x="370" y="242" width="260" height="9" fill="#07070d"/><rect x="370" y="222" width="260" height="12" fill="#07070d"/></g></g>
+</g>
+<ellipse cx="500" cy="300" rx="400" ry="26" fill="url(#hz)"/>
+<rect y="300" width="1000" height="140" fill="url(#floor)"/>
+<g clip-path="url(#fl)"><g><line class="vl" x1="500" y1="300" x2="-1420" y2="440"/><line class="vl" x1="500" y1="300" x2="-1300" y2="440"/><line class="vl" x1="500" y1="300" x2="-1180" y2="440"/><line class="vl" x1="500" y1="300" x2="-1060" y2="440"/><line class="vl" x1="500" y1="300" x2="-940" y2="440"/><line class="vl" x1="500" y1="300" x2="-820" y2="440"/><line class="vl" x1="500" y1="300" x2="-700" y2="440"/><line class="vl" x1="500" y1="300" x2="-580" y2="440"/><line class="vl" x1="500" y1="300" x2="-460" y2="440"/><line class="vl" x1="500" y1="300" x2="-340" y2="440"/><line class="vl" x1="500" y1="300" x2="-220" y2="440"/><line class="vl" x1="500" y1="300" x2="-100" y2="440"/><line class="vl" x1="500" y1="300" x2="20" y2="440"/><line class="vl" x1="500" y1="300" x2="140" y2="440"/><line class="vl" x1="500" y1="300" x2="260" y2="440"/><line class="vl" x1="500" y1="300" x2="380" y2="440"/><line class="vl" x1="500" y1="300" x2="500" y2="440"/><line class="vl" x1="500" y1="300" x2="620" y2="440"/><line class="vl" x1="500" y1="300" x2="740" y2="440"/><line class="vl" x1="500" y1="300" x2="860" y2="440"/><line class="vl" x1="500" y1="300" x2="980" y2="440"/><line class="vl" x1="500" y1="300" x2="1100" y2="440"/><line class="vl" x1="500" y1="300" x2="1220" y2="440"/><line class="vl" x1="500" y1="300" x2="1340" y2="440"/><line class="vl" x1="500" y1="300" x2="1460" y2="440"/><line class="vl" x1="500" y1="300" x2="1580" y2="440"/><line class="vl" x1="500" y1="300" x2="1700" y2="440"/><line class="vl" x1="500" y1="300" x2="1820" y2="440"/><line class="vl" x1="500" y1="300" x2="1940" y2="440"/><line class="vl" x1="500" y1="300" x2="2060" y2="440"/><line class="vl" x1="500" y1="300" x2="2180" y2="440"/><line class="vl" x1="500" y1="300" x2="2300" y2="440"/><line class="vl" x1="500" y1="300" x2="2420" y2="440"/></g><line class="gl" style="animation-delay:0s" x1="0" x2="1000" y1="300" y2="300"/><line class="gl" style="animation-delay:-0.4s" x1="0" x2="1000" y1="300" y2="300"/><line class="gl" style="animation-delay:-0.8s" x1="0" x2="1000" y1="300" y2="300"/><line class="gl" style="animation-delay:-1.2s" x1="0" x2="1000" y1="300" y2="300"/><line class="gl" style="animation-delay:-1.6s" x1="0" x2="1000" y1="300" y2="300"/><line class="gl" style="animation-delay:-2s" x1="0" x2="1000" y1="300" y2="300"/><line class="gl" style="animation-delay:-2.4s" x1="0" x2="1000" y1="300" y2="300"/><line class="gl" style="animation-delay:-2.8s" x1="0" x2="1000" y1="300" y2="300"/><line class="gl" style="animation-delay:-3.2s" x1="0" x2="1000" y1="300" y2="300"/></g>
+<rect x="0" y="299" width="1000" height="2" fill="#00e5ff" opacity=".85"/>
+<rect class="scan" x="0" y="0" width="1000" height="40" fill="url(#sc)"/>
+
+<g class="m" font-size="94" font-weight="800" letter-spacing="8" text-anchor="middle">
+<text x="500" y="150" fill="none" stroke="#00e5ff" stroke-width="10" stroke-opacity=".16">ENZOCEON</text>
+<text class="ga" x="500" y="150" fill="#00e5ff">ENZOCEON</text>
+<text class="gb" x="500" y="150" fill="#ff3df5">ENZOCEON</text>
+<text class="gm" x="500" y="150" fill="url(#tg)">ENZOCEON</text>
+</g>
+
+<rect x="150" y="338" width="700" height="38" rx="19" fill="#07070d" opacity=".6" stroke="#00e5ff" stroke-opacity=".3"/>
+<text class="m ph ph1" x="500" y="363" text-anchor="middle" font-size="20" letter-spacing="2" fill="#00e5ff">VIBECODER &amp; CREATIVE DEVELOPER</text><text class="m ph ph2" x="500" y="363" text-anchor="middle" font-size="20" letter-spacing="2" fill="#00e5ff">TURNING WILD IDEAS INTO USEFUL TOOLS</text><text class="m ph ph3" x="500" y="363" text-anchor="middle" font-size="20" letter-spacing="2" fill="#00e5ff">DESIGN. CODE. SHIP. REPEAT.</text><text class="m ph ph4" x="500" y="363" text-anchor="middle" font-size="20" letter-spacing="2" fill="#00e5ff">BUILDING THINGS THAT PROBABLY SHOULDN'T EXIST</text>
+
+<path class="br" d="M20 56 V20 H56"/><path class="br" d="M980 56 V20 H944"/>
+<path class="br" d="M20 384 V420 H56"/><path class="br" d="M980 384 V420 H944"/>
+<circle class="dot" cx="76" cy="46" r="4.5" fill="#3dffa0"/>
+<text class="m" x="90" y="50" font-size="12" letter-spacing="3" fill="#8b8fa8">STATUS: SHIPPING</text>
+<text class="m" x="950" y="50" font-size="12" letter-spacing="3" text-anchor="end" fill="#8b8fa8">VIBE-OS // 2026</text>
+</g>
+<rect x=".75" y=".75" width="998.5" height="438.5" rx="21.5" fill="none" stroke="#00e5ff" stroke-opacity=".35" stroke-width="1.5"/>
+</svg>

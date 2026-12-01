@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-label="See you in the next ship. Made with caffeine, curiosity and questionable prompts.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07070d"/><stop offset="1" stop-color="#1a1040"/></linearGradient>
+<linearGradient id="w1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".7"/><stop offset="1" stop-color="#8b5cf6" stop-opacity=".15"/></linearGradient>
+<linearGradient id="w2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00e5ff" stop-opacity=".55"/><stop offset="1" stop-color="#00e5ff" stop-opacity=".1"/></linearGradient>
+<linearGradient id="tg" gradientUnits="userSpaceOnUse" x1="250" y1="0" x2="750" y2="0" spreadMethod="repeat"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#7df4ff"/><stop offset=".7" stop-color="#c4b5fd"/><stop offset="1" stop-color="#fff"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="500 0" dur="4s" repeatCount="indefinite"/></linearGradient>
+<clipPath id="cp"><rect width="1000" height="230" rx="22"/></clipPath>
+</defs>
+<style>
+.m{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.pt{animation:rise 6s ease-in infinite}
+@keyframes rise{0%{transform:translateY(30px);opacity:0}20%{opacity:.9}100%{transform:translateY(-70px);opacity:0}}
+.wv1{animation:wv 9s linear infinite}
+.wv2{animation:wv 14s linear infinite reverse}
+.wv3{animation:wv 20s linear infinite}
+@keyframes wv{from{transform:translateX(0)}to{transform:translateX(-500px)}}
+.tt{animation:tt 3.2s ease-in-out infinite alternate}
+@keyframes tt{from{opacity:.85}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#cp)">
+<rect width="1000" height="230" fill="url(#bg)"/>
+<circle class="pt" style="animation-duration:4.74s;animation-delay:-6.26s" cx="41.92" cy="185.63" r="1.12" fill="#fff"/><circle class="pt" style="animation-duration:6.04s;animation-delay:-4s" cx="847.04" cy="96.78" r="1.03" fill="#00e5ff"/><circle class="pt" style="animation-duration:7.55s;animation-delay:-8.78s" cx="597.18" cy="179.42" r="1.45" fill="#fff"/><circle class="pt" style="animation-duration:8.82s;animation-delay:-3.9s" cx="466.63" cy="109.3" r="1.15" fill="#00e5ff"/><circle class="pt" style="animation-duration:4.58s;animation-delay:-0.28s" cx="505.29" cy="119.78" r="1.22" fill="#fff"/><circle class="pt" style="animation-duration:7.9s;animation-delay:-3.14s" cx="595.96" cy="108.49" r="1.91" fill="#00e5ff"/><circle class="pt" style="animation-duration:6.35s;animation-delay:-5.71s" cx="207.43" cy="92.23" r="1.17" fill="#fff"/><circle class="pt" style="animation-duration:5.2s;animation-delay:-1.07s" cx="936.96" cy="142.79" r="1.44" fill="#00e5ff"/><circle class="pt" style="animation-duration:7.38s;animation-delay:-3.8s" cx="334.79" cy="108.94" r="1.81" fill="#fff"/><circle class="pt" style="animation-duration:5s;animation-delay:-2.04s" cx="774.46" cy="154.68" r="2.1" fill="#00e5ff"/><circle class="pt" style="animation-duration:4.43s;animation-delay:-1.99s" cx="509.87" cy="152.94" r="0.85" fill="#fff"/><circle class="pt" style="animation-duration:7.66s;animation-delay:-1.74s" cx="500.45" cy="96.2" r="1.09" fill="#00e5ff"/><circle class="pt" style="animation-duration:7.94s;animation-delay:-2.54s" cx="325.06" cy="78.14" r="1.89" fill="#fff"/><circle class="pt" style="animation-duration:7.32s;animation-delay:-2.94s" cx="593.83" cy="110.57" r="0.8" fill="#00e5ff"/><circle class="pt" style="animation-duration:7.66s;animation-delay:-7.61s" cx="358.07" cy="174.66" r="1.76" fill="#fff"/><circle class="pt" style="animation-duration:5.68s;animation-delay:-5.36s" cx="26.7" cy="77.1" r="2.18" fill="#00e5ff"/><circle class="pt" style="animation-duration:7.12s;animation-delay:-7.56s" cx="929.49" cy="107.39" r="2.06" fill="#fff"/><circle class="pt" style="animation-duration:5.71s;animation-delay:-1.95s" cx="344.18" cy="94.97" r="1.86" fill="#00e5ff"/><circle class="pt" style="animation-duration:8.18s;animation-delay:-2.26s" cx="77" cy="94.64" r="1.05" fill="#fff"/><circle class="pt" style="animation-duration:6.06s;animation-delay:-3.73s" cx="119.39" cy="127.43" r="1.06" fill="#00e5ff"/><circle class="pt" style="animation-duration:8.44s;animation-delay:-3.16s" cx="439.11" cy="159.05" r="1.39" fill="#fff"/><circle class="pt" style="animation-duration:8.11s;animation-delay:-6.97s" cx="111.23" cy="89.74" r="1.45" fill="#00e5ff"/><circle class="pt" style="animation-duration:7.89s;animation-delay:-2.27s" cx="181.99" cy="113.08" r="0.97" fill="#fff"/><circle class="pt" style="animation-duration:7.61s;animation-delay:-1.99s" cx="595.72" cy="104.35" r="1.23" fill="#00e5ff"/><circle class="pt" style="animation-duration:5.29s;animation-delay:-0.75s" cx="606.3" cy="141.17" r="0.98" fill="#fff"/><circle class="pt" style="animation-duration:6.47s;animation-delay:-7.29s" cx="555.88" cy="89" r="1.39" fill="#00e5ff"/>
+<text class="m tt" x="500" y="88" font-size="38" font-weight="800" letter-spacing="7" text-anchor="middle" fill="url(#tg)">SEE YOU IN THE NEXT SHIP</text>
+<text class="m" x="500" y="124" font-size="14" letter-spacing="1" text-anchor="middle" fill="#8b8fa8">made with caffeine, curiosity and questionable prompts</text>
+<path class="wv3" d="M0 172 Q125 152 250 172 T500 172 T750 172 T1000 172 T1250 172 T1500 172 T1750 172 T2000 172 V230 H0 Z" fill="#1b1442" opacity=".95"/>
+<path class="wv2" d="M0 166 Q125 138 250 166 T500 166 T750 166 T1000 166 T1250 166 T1500 166 T1750 166 T2000 166 V230 H0 Z" fill="url(#w2)"/>
+<path class="wv1" d="M0 158 Q125 122 250 158 T500 158 T750 158 T1000 158 T1250 158 T1500 158 T1750 158 T2000 158 V230 H0 Z" fill="url(#w1)"/>
+</g>
+<rect x=".75" y=".75" width="998.5" height="228.5" rx="21.5" fill="none" stroke="#00e5ff" stroke-opacity=".3" stroke-width="1.5"/>
+</svg>

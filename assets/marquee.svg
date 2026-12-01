@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="128" viewBox="0 0 1000 128" role="img" aria-label="Scrolling banner: vibecoder, creative developer, UI and UX, automation, design, digital art">
+<defs>
+<linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#00e5ff" stop-opacity="0"/><stop offset=".5" stop-color="#00e5ff"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></linearGradient>
+<linearGradient id="fl" x1="0" x2="1"><stop offset="0" stop-color="#07070d"/><stop offset=".1" stop-color="#07070d" stop-opacity="0"/><stop offset=".9" stop-color="#07070d" stop-opacity="0"/><stop offset="1" stop-color="#07070d"/></linearGradient>
+<linearGradient id="pn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d0b1a"/><stop offset="1" stop-color="#120d28"/></linearGradient>
+<clipPath id="cp"><rect width="1000" height="128" rx="14"/></clipPath>
+</defs>
+<style>
+.m{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.mq0{animation:mq0 23.28s linear infinite}@keyframes mq0{from{transform:translateX(0px)}to{transform:translateX(-1280.4px)}}.mq1{animation:mq1 31.68s linear infinite}@keyframes mq1{from{transform:translateX(-1742.4px)}to{transform:translateX(0px)}}
+.sw{animation:sw 3.8s linear infinite}
+@keyframes sw{from{transform:translateX(-220px)}to{transform:translateX(1040px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#cp)">
+<rect width="1000" height="128" fill="url(#pn)"/>
+<g class="mq0"><text class="m" x="0" y="52" font-size="22" font-weight="800" textLength="1280.4" lengthAdjust="spacing" fill="#f5f7ff" xml:space="preserve">VIBECODER  //  CREATIVE DEVELOPER  //  UI / UX  //  AUTOMATION  //  DESIGN  //  DIGITAL ART  //  </text><text class="m" x="1280.4" y="52" font-size="22" font-weight="800" textLength="1280.4" lengthAdjust="spacing" fill="#f5f7ff" xml:space="preserve">VIBECODER  //  CREATIVE DEVELOPER  //  UI / UX  //  AUTOMATION  //  DESIGN  //  DIGITAL ART  //  </text></g><g class="mq1"><text class="m" x="0" y="100" font-size="22" font-weight="800" textLength="1742.4" lengthAdjust="spacing" fill="none" stroke="#8b5cf6" stroke-width="1.4" xml:space="preserve">IDEAS  &gt;&gt;  PROTOTYPES  &gt;&gt;  PRODUCTS  &gt;&gt;  SHIPPED  &gt;&gt;  REPEAT  &gt;&gt;  IDEAS  &gt;&gt;  PROTOTYPES  &gt;&gt;  PRODUCTS  &gt;&gt;  SHIPPED  &gt;&gt;  REPEAT  &gt;&gt;  </text><text class="m" x="1742.4" y="100" font-size="22" font-weight="800" textLength="1742.4" lengthAdjust="spacing" fill="none" stroke="#8b5cf6" stroke-width="1.4" xml:space="preserve">IDEAS  &gt;&gt;  PROTOTYPES  &gt;&gt;  PRODUCTS  &gt;&gt;  SHIPPED  &gt;&gt;  REPEAT  &gt;&gt;  IDEAS  &gt;&gt;  PROTOTYPES  &gt;&gt;  PRODUCTS  &gt;&gt;  SHIPPED  &gt;&gt;  REPEAT  &gt;&gt;  </text></g>
+<rect width="1000" height="128" fill="url(#fl)"/>
+<rect x="0" y="1" width="1000" height="2" fill="#8b5cf6" opacity=".5"/>
+<rect x="0" y="125" width="1000" height="2" fill="#8b5cf6" opacity=".5"/>
+<rect class="sw" x="0" y="1" width="200" height="2" fill="url(#ln)"/>
+<rect class="sw" style="animation-delay:-1.9s" x="0" y="125" width="200" height="2" fill="url(#ln)"/>
+</g>
+</svg>
